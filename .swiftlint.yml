@@ -1,0 +1,6 @@
+included:
+  - App
+  - Tests
+identifier_name:
+  min_length: 2
+line_length: 120
