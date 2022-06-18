@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0A6E5891E58B15ACD0EBD02B /* Crate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F8A91F1C13B442675FF9627 /* Crate.swift */; };
 		9776A2DDBA7936948C0FE25B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6CA86D029D369D242C31D5D /* AppDelegate.swift */; };
 		9D5AF8EE58E604AB622FDEE5 /* Album.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB8B3A63BD7C75B01087AA40 /* Album.swift */; };
 		A8F5C0C78604F502B0CDD69E /* CrateController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 192266AE4C0071049D67A364 /* CrateController.swift */; };
@@ -25,6 +26,7 @@
 /* Begin PBXFileReference section */
 		0686818AC961F133F0751B37 /* RecordCrate.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RecordCrate.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		192266AE4C0071049D67A364 /* CrateController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrateController.swift; sourceTree = "<group>"; };
+		2F8A91F1C13B442675FF9627 /* Crate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Crate.swift; sourceTree = "<group>"; };
 		B6CA86D029D369D242C31D5D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		C6C50F7271C918B4DC493021 /* RecordCrateTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RecordCrateTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		FB8B3A63BD7C75B01087AA40 /* Album.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Album.swift; sourceTree = "<group>"; };
@@ -52,6 +54,7 @@
 			children = (
 				FB8B3A63BD7C75B01087AA40 /* Album.swift */,
 				B6CA86D029D369D242C31D5D /* AppDelegate.swift */,
+				2F8A91F1C13B442675FF9627 /* Crate.swift */,
 				192266AE4C0071049D67A364 /* CrateController.swift */,
 			);
 			path = App;
@@ -149,6 +152,7 @@
 			files = (
 				9D5AF8EE58E604AB622FDEE5 /* Album.swift in Sources */,
 				9776A2DDBA7936948C0FE25B /* AppDelegate.swift in Sources */,
+				0A6E5891E58B15ACD0EBD02B /* Crate.swift in Sources */,
 				A8F5C0C78604F502B0CDD69E /* CrateController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
