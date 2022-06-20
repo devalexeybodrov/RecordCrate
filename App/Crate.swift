@@ -11,3 +11,15 @@ struct Crate {
         }
     }
 }
+
+extension Crate {
+    func matching(_ query: String) -> [Album] {
+        let term = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !term.isEmpty else { return albums }
+        return albums.filter { album in
+            [album.title, album.artist].contains {
+                $0.range(of: term, options: [.caseInsensitive, .diacriticInsensitive]) != nil
+            }
+        }
+    }
+}
