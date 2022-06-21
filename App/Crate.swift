@@ -23,3 +23,13 @@ extension Crate {
         }
     }
 }
+
+extension Crate {
+    func shelves(for query: String) -> [Shelf: [Int]] {
+        let visible = matching(query)
+        let groups = Dictionary(grouping: visible) { album -> Shelf in
+            picks.contains(album.id) ? .picks : .rest
+        }
+        return groups.mapValues { $0.map(\.id) }
+    }
+}
