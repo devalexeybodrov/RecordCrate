@@ -29,4 +29,21 @@ final class CrateTests: XCTestCase {
         XCTAssertEqual(crate.matching("   ").count, Album.crate.count)
         XCTAssertTrue(crate.matching("jupiter").isEmpty)
     }
+
+    func testClearingSearchBringsPicksBack() {
+        var crate = Crate(albums: Album.crate)
+        crate.toggle(14)
+        XCTAssertNil(crate.shelves(for: "rio")[.picks])
+        XCTAssertEqual(crate.shelves(for: "")[.picks], [14])
+        XCTAssertEqual(crate.shelves(for: "light")[.rest], [11])
+    }
+
+    func testOneShelfWhenEverythingIsPicked() {
+        var crate = Crate(albums: Album.crate)
+        for album in Album.crate {
+            crate.toggle(album.id)
+        }
+        XCTAssertNil(crate.shelves(for: "")[.rest])
+        XCTAssertEqual(crate.shelves(for: "")[.picks], Album.crate.map(\.id))
+    }
 }
