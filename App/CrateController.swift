@@ -26,6 +26,13 @@ final class CrateController: UITableViewController {
         refresh(animated: false)
     }
 
+    override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
+        tableView.deselectRow(at: indexPath, animated: true)
+        guard let id = source?.itemIdentifier(for: indexPath) else { return }
+        crate.toggle(id)
+        refresh(animated: true)
+    }
+
     // MARK: - Updates
 
     private func refresh(animated: Bool) {
