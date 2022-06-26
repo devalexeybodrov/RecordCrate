@@ -23,6 +23,12 @@ final class CrateController: UITableViewController {
             cell.contentConfiguration = content
             return cell
         }
+        let search = UISearchController(searchResultsController: nil)
+        search.obscuresBackgroundDuringPresentation = false
+        search.searchResultsUpdater = self
+        search.searchBar.placeholder = "Title or artist"
+        navigationItem.searchController = search
+        navigationItem.hidesSearchBarWhenScrolling = false
         refresh(animated: false)
     }
 
@@ -37,5 +43,12 @@ final class CrateController: UITableViewController {
 
     private func refresh(animated: Bool) {
         source?.show(crate.shelves(for: query), animated: animated)
+    }
+}
+
+extension CrateController: UISearchResultsUpdating {
+    func updateSearchResults(for searchController: UISearchController) {
+        query = searchController.searchBar.text ?? ""
+        refresh(animated: false)
     }
 }
