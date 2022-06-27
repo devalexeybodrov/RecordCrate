@@ -10,6 +10,7 @@
 		0A6E5891E58B15ACD0EBD02B /* Crate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F8A91F1C13B442675FF9627 /* Crate.swift */; };
 		16B85E32F7ACB3E3E6814E43 /* Shelf.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F79147F996EE25CCA1E79D2 /* Shelf.swift */; };
 		1B58CF28CA0C294246C65F26 /* CrateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D568F608567167A2EF74055E /* CrateTests.swift */; };
+		2FE2447BDF28D0B7918AC7AC /* Sleeve.swift in Sources */ = {isa = PBXBuildFile; fileRef = 104FF75156F337116DB14046 /* Sleeve.swift */; };
 		8ACBEDEFFFCAD861A95C53D7 /* CrateDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7DC6C11223E64168FC759BF /* CrateDataSource.swift */; };
 		9776A2DDBA7936948C0FE25B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6CA86D029D369D242C31D5D /* AppDelegate.swift */; };
 		9D5AF8EE58E604AB622FDEE5 /* Album.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB8B3A63BD7C75B01087AA40 /* Album.swift */; };
@@ -28,6 +29,7 @@
 
 /* Begin PBXFileReference section */
 		0686818AC961F133F0751B37 /* RecordCrate.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RecordCrate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		104FF75156F337116DB14046 /* Sleeve.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sleeve.swift; sourceTree = "<group>"; };
 		192266AE4C0071049D67A364 /* CrateController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrateController.swift; sourceTree = "<group>"; };
 		2F8A91F1C13B442675FF9627 /* Crate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Crate.swift; sourceTree = "<group>"; };
 		4F79147F996EE25CCA1E79D2 /* Shelf.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shelf.swift; sourceTree = "<group>"; };
@@ -65,6 +67,7 @@
 				192266AE4C0071049D67A364 /* CrateController.swift */,
 				A7DC6C11223E64168FC759BF /* CrateDataSource.swift */,
 				4F79147F996EE25CCA1E79D2 /* Shelf.swift */,
+				104FF75156F337116DB14046 /* Sleeve.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -166,6 +169,7 @@
 				A8F5C0C78604F502B0CDD69E /* CrateController.swift in Sources */,
 				8ACBEDEFFFCAD861A95C53D7 /* CrateDataSource.swift in Sources */,
 				16B85E32F7ACB3E3E6814E43 /* Shelf.swift in Sources */,
+				2FE2447BDF28D0B7918AC7AC /* Sleeve.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

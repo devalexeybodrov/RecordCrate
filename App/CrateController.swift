@@ -12,12 +12,18 @@ final class CrateController: UITableViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         title = "Record Crate"
+        tableView.rowHeight = UITableView.automaticDimension
+        tableView.estimatedRowHeight = 76
+        tableView.separatorInset.left = 84
         navigationController?.navigationBar.prefersLargeTitles = true
         source = CrateDataSource(tableView: tableView) { [weak self] table, _, id in
             guard let self = self, let album = self.crate.albums.first(where: { $0.id == id }) else { return nil }
             let cell = table.dequeueReusableCell(withIdentifier: "Album")
                 ?? UITableViewCell(style: .subtitle, reuseIdentifier: "Album")
             var content = cell.defaultContentConfiguration()
+            content.image = Sleeve.image(for: album.id)
+            content.textProperties.font = .preferredFont(forTextStyle: .headline)
+            content.secondaryTextProperties.color = .secondaryLabel
             content.text = album.title
             content.secondaryText = album.artist
             cell.contentConfiguration = content
