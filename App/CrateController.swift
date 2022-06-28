@@ -26,7 +26,10 @@ final class CrateController: UITableViewController {
             content.secondaryTextProperties.color = .secondaryLabel
             content.text = album.title
             content.secondaryText = album.artist
+            content.directionalLayoutMargins.top = 10
+            content.directionalLayoutMargins.bottom = 10
             cell.contentConfiguration = content
+            cell.accessibilityHint = "Double tap to move this record to the other shelf."
             return cell
         }
         let search = UISearchController(searchResultsController: nil)
@@ -48,7 +51,14 @@ final class CrateController: UITableViewController {
     // MARK: - Updates
 
     private func refresh(animated: Bool) {
-        source?.show(crate.shelves(for: query), animated: animated)
+        let groups = crate.shelves(for: query)
+        let message = UILabel()
+        message.text = "No matches. Try another artist."
+        message.textAlignment = .center
+        message.textColor = .secondaryLabel
+        message.numberOfLines = 0
+        tableView.backgroundView = groups.isEmpty ? message : nil
+        source?.show(groups, animated: animated)
     }
 }
 
